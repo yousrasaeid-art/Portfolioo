@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdelrahman SaadEldien - Data Analyst Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="min-h-screen bg-gray-50 text-gray-800 selection:bg-blue-200">
+    <nav class="fixed w-full bg-white/90 backdrop-blur-sm z-50 border-b border-gray-100 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex justify-between items-center">
+            <span class="text-xl font-bold tracking-tighter text-blue-600">Abdelrahman SaadEldien</span>
+            <div class="space-x-6 text-sm font-medium text-gray-600 hidden sm:flex">
+                <a href="#about" class="hover:text-blue-600 transition-colors">About</a>
+                <a href="#portfolio" class="hover:text-blue-600 transition-colors">Projects</a>
+                <a href="#contact" class="hover:text-blue-600 transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-24 max-w-6xl mx-auto px-4 py-12">
+        <section id="home" class="grid lg:grid-cols-2 gap-12 items-center min-h-[75vh]">
+            <div>
+                <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold mb-6 inline-block">📊 Data Analyst & Power BI Developer</span>
+                <h1 class="text-4xl lg:text-6xl font-extrabold text-gray-900 mb-4">Hi there, I am <span class="text-blue-600">Abdelrahman</span>.</h1>
+                <p class="text-lg text-gray-600 mb-8 leading-relaxed">I specialize in turning raw data into strategic Business Intelligence. Leveraging advanced Power BI dashboards, robust Data Modeling, and deep analytical insights.</p>
+                <div class="flex gap-4">
+                    <a href="#portfolio" class="px-8 py-3 bg-blue-600 text-white font-semibold rounded-lg shadow-md hover:bg-blue-700 transition-all">View Projects</a>
+                    <a href="#contact" class="px-8 py-3 bg-white text-gray-700 border border-gray-200 font-semibold rounded-lg shadow-sm hover:bg-gray-50 transition-all">Get in touch</a>
+                </div>
+            </div>
+            <div class="flex justify-center">
+                <div class="w-72 h-80 sm:w-80 sm:h-96 rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=800" alt="Abdelrahman SaadEldien" class="w-full h-full object-cover object-top">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="py-20">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900">About Me</h2>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 max-w-3xl mx-auto">
+                <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                    Results-driven Data Analyst based in Giza, Egypt, with a strong background in economics and business intelligence. Currently working at CRC Dorra, specializing in Python, SQL, and Power BI dashboards to automate reporting and drive operational efficiency.
+                </p>
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div class="p-4 bg-blue-50 rounded-xl">
+                        <h4 class="font-bold text-blue-900 mb-1">Experience</h4>
+                        <p class="text-sm text-blue-700">Data Analyst at CRC Dorra (June 2024 - Present)</p>
+                    </div>
+                    <div class="p-4 bg-gray-50 rounded-xl">
+                        <h4 class="font-bold text-gray-900 mb-1">Core Tech</h4>
+                        <p class="text-sm text-gray-700">Power BI, Python, SQL, DAX, Tableau</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="py-20">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900">Featured Projects</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Olist E-Commerce Analysis</h3>
+                    <p class="text-gray-600 text-sm mb-4">Cleaned and modeled data from 9 tables to create an interactive Power BI dashboard and sales forecasting model.</p>
+                    <span class="text-xs bg-blue-50 text-blue-700 px-2 py-1 rounded font-semibold">Power BI, Excel</span>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Online Retail Customer Segmentation</h3>
+                    <p class="text-gray-600 text-sm mb-4">Applied RFM analysis and K-Means clustering using Python and SQL to segment customers for targeted campaigns.</p>
+                    <span class="text-xs bg-purple-50 text-purple-700 px-2 py-1 rounded font-semibold">Python, SQL, Power BI</span>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Adventure Works BI Dashboard</h3>
+                    <p class="text-gray-600 text-sm mb-4">Built star schema data model and complex DAX measures for advanced time intelligence and performance tracking.</p>
+                    <span class="text-xs bg-pink-50 text-pink-700 px-2 py-1 rounded font-semibold">Power BI, DAX</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-20 text-center bg-white rounded-2xl shadow-sm border border-gray-100 my-12 p-8">
+            <h2 class="text-3xl font-bold mb-4 text-gray-900">Let's Connect</h2>
+            <p class="text-gray-600 mb-6">Feel free to reach out via email or phone for any opportunities!</p>
+            <div class="flex justify-center gap-4 flex-wrap">
+                <a href="mailto:abdelrahmansaadeldien96@gmail.com" class="px-6 py-3 bg-gray-900 text-white font-semibold rounded-lg shadow hover:bg-gray-800 transition-colors">Email Me</a>
+                <a href="https://wa.me/2001090751724" target="_blank" class="px-6 py-3 bg-green-600 text-white font-semibold rounded-lg shadow hover:bg-green-700 transition-colors">WhatsApp</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-6 text-center text-sm">
+        <p>© 2026 Abdelrahman SaadEldien. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
